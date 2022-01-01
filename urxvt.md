@@ -2,7 +2,7 @@
 
 Resources for configuration and notes.
 
-## general links
+## sources
 
 - [sample config](https://addy-dclxvi.github.io/post/configuring-urxvt/)
 - [gruvbox color scheme](https://github.com/morhetz/gruvbox-contrib/blob/master/xresources/gruvbox-dark.xresources)
