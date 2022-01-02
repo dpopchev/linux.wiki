@@ -122,8 +122,7 @@ Make sure the shortcut is not captured by the environment.
 Install with
 
 ```
-git clone git@github.com:muennich/urxvt-perls.git
-mv urxvt-perls/keydboard-select ~/.urxvt/ext/.
+TBD
 ```
 
 Load with
@@ -145,3 +144,7 @@ y/Return:   Copy selection to primary buffer, Return: quit afterwards
 Y:          Copy selected lines to primary buffer or cursor line and quit
 q/Escape:   Quit keyboard selection mode
 ```
+
+## tabbed
+## pasta
+## resize-font
